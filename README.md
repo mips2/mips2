@@ -1,4 +1,8 @@
-<img src="./orbit.webp" width="100%" alt="Liam Morgan — Full-stack software engineer and AI researcher">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./orbit.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./orbit-light.webp">
+  <img src="./orbit-light.webp" width="100%" alt="Liam Morgan — Full-stack software engineer and AI researcher">
+</picture>
 
 ---
 
